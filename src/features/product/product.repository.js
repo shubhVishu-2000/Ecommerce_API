@@ -3,7 +3,7 @@ import { getDB } from "../../config/mongodb.js";
 import { ApplicationError } from "../../error-handler/applicationError.js";
 
 
-class ProductRepository{
+class ProductRepository{ 
 
     constructor(){
         this.collection = "products";

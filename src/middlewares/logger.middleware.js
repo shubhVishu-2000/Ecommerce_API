@@ -7,7 +7,7 @@ async function log(logData) {
     logData = `\n ${new Date().toString()} - ${logData}`;
     await fsPromise.appendFile(
       'log.txt',
-      logData
+      logData 
     );
   } catch (err) {
     console.log(err);

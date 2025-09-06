@@ -1,7 +1,7 @@
 import bAuth from 'express-basic-auth';
 import UserModel from '../features/user/user.model.js';
 
-const basicAuthorizer = (username, password) => {
+const basicAuthorizer = (username, password) => { 
   // 1. Get users
   const users = UserModel.getAll();
   // 2. Compare email

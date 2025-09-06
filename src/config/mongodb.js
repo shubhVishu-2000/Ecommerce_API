@@ -4,7 +4,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const url = process.env.DB_URL;
-console.log("URL: " + url);
+console.log("URL: " + url); 
 
 let client;
 export const connectToMongoDB = () => {

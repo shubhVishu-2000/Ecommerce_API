@@ -8,7 +8,7 @@ export default class ProductController {
   }
 
   async getAllProducts(req, res) {
-    try{
+    try{ 
       const products = await this.productRepository.getAll();
       res.status(200).send(products);
     }catch(err){

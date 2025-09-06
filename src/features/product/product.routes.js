@@ -7,7 +7,7 @@ import { upload } from '../../middlewares/fileupload.middleware.js';
 
 // 2. Initialize Express router.
 const productRouter = express.Router();
-
+ 
 const productController = new ProductController();
 
 // All the paths to controller methods.

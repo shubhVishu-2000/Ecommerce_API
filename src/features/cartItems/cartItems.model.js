@@ -7,7 +7,7 @@ export default class CartItemModel {
     this.id = id;
   }
 
-  static add(productID, userID, quantity) {
+  static add(productID, userID, quantity) { 
     const cartItem = new CartItemModel(
       productID,
       userID,

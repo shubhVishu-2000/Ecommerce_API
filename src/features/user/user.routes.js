@@ -7,7 +7,7 @@ import UserController from './user.controller.js';
 // 2. Initialize Express router.
 const userRouter = express.Router();
 
-const userController = new UserController();
+const userController = new UserController(); 
 
 // All the paths to controller methods.
 

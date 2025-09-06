@@ -4,7 +4,7 @@ import UserModel from '../user/user.model.js';
 export default class ProductModel {
   constructor(
     name,
-    desc,
+    desc, 
     price,
     imageUrl,
     category,

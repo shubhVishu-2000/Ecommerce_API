@@ -7,7 +7,7 @@ class UserRepository {
   }
 
   async signUp(newUser) {
-    try {
+    try { 
       // 1. Get the database
       const db = getDB();
       // 2. Get the collection

@@ -6,7 +6,7 @@ import OrderModel from "./order.model.js";
 
 export default class OrderRepository {
   constructor() {
-    this.orders = "orders";
+    this.orders = "orders"; 
   }
 
   async placeOrder(userID) {

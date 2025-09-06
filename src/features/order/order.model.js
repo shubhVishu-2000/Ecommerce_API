@@ -5,3 +5,4 @@ export default class OrderModel {
     this.timestamp = timestamp;
   }
 }
+ 

@@ -7,7 +7,7 @@ export default class UserController {
   constructor() {
     this.userRepository = new UserRepository();
   }
-
+ 
   async signUp(req, res) {
     const { name, email, password, type } = req.body;
 
